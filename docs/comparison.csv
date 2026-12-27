@@ -1,0 +1,10 @@
+device,method,sigma 5,sigma 20,sigma 50,sigma 100,difference
+CPU,separate passes,23.66,25.73,31.05,38.06,0
+CPU,repeated integration,61.03,62.88,70.01,77.68,0
+CPU,ring buffers,10.96,10.91,12.54,12.88,0
+CPU,differences and sums (this program),3.42,3.42,3.37,3.87,0
+CUDA,ordinary convolution,0.25,0.88,2.12,3.95,1
+CUDA,separate launches,5.90,5.86,7.23,8.40,0
+CUDA,differences and sums (warm-up),0.36,0.50,0.69,1.02,0
+CUDA,differences and sums (carries),0.64,0.73,0.77,0.77,0
+CUDA,differences and sums (warps),0.23,0.23,0.32,0.34,0
